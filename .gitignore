@@ -1,0 +1,4 @@
+.env
+.env.local
+backend/CreditCardProject/wwwroot/uploads/
+node_modules/
